@@ -1,0 +1,64 @@
+{
+ "tempcep": [
+ {
+ "cep": "04280130",
+ "logradouro": "Rua Frei João",
+ "complemento": "",
+ "unidade": "",
+ "bairro": "Vila Nair",
+ "localidade": "São Paulo",
+ "uf": "SP",
+ "estado": "São Paulo",
+ "regiao": "Sudeste",
+ "ibge": "3550308",
+ "gia": "1004",
+ "ddd": "11",
+ "siafi": "7107"
+ },
+ {
+ "cep": "01301000",
+ "logradouro": "Rua da Consolação",
+ "complemento": "até 1099 - lado ímpar",
+ "unidade": "",
+ "bairro": "Consolação",
+ "localidade": "São Paulo",
+ "uf": "SP",
+ "estado": "São Paulo",
+ "regiao": "Sudeste",
+ "ibge": "3550308",
+ "gia": "1004",
+ "ddd": "11",
+ "siafi": "7107"
+ },
+ {
+ "cep": "01310000",
+ "logradouro": "Avenida Paulista",
+ "complemento": "até 610 - lado par",
+ "unidade": "",
+ "bairro": "Bela Vista",
+ "localidade": "São Paulo",
+ "uf": "SP",
+ "estado": "São Paulo",
+ "regiao": "Sudeste",
+ "ibge": "3550308",
+ "gia": "1004",
+ "ddd": "11",
+ "siafi": "7107"
+ },
+ {
+ "cep": "03694000",
+ "logradouro": "Avenida Águia de Haia",
+ "complemento": "até 3301/3302",
+ "unidade": "",
+ "bairro": "Parque Paineiras",
+ "localidade": "São Paulo",
+ "uf": "SP",
+ "estado": "São Paulo",
+ "regiao": "Sudeste",
+ "ibge": "3550308",
+ "gia": "1004",
+ "ddd": "11",
+ "siafi": "7107"
+ }
+ ]
+} 
